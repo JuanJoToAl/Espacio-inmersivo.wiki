@@ -1,5 +1,3 @@
-# Pagina 1
-
 ## Título del proyecto
 
 Espacio Inmersivo
@@ -34,7 +32,7 @@ Inmersion, experiencia, automatizacion, PCB.
 ### El funcionamiento del proyecto desde el punto de vista del usuario
 ## Recomendaciones y conclusiones
 
-# Contexto (Página 2)
+# Contexto 
 
 ## Problemática
 La problemática o dilema central de un espacio inmersivo basado en experiencias naturales es conciliar su doble impacto: en lo individual, busca provocar reflexión mediante la inclusión activa del usuario; en lo global, pretende redefinir el rol del espectador como eje indispensable para completar la obra.
@@ -54,7 +52,7 @@ El proyecto puede influir en pequeña escala a la gente que sea testigo o partic
 
 
 
-# Diseño de la solución (Página 3)
+# Diseño de la solución 
 ## Diagramas de caja negra (abstractos)
 La siguiente imagen muestra un diagrama de caja negra sobre el proyecto. 
 ![Diagrama de caja negra](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Diagrama%20de%20caja%20negra.png)
