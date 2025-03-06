@@ -16,7 +16,7 @@ El presente proyecto consiste en un **sistema automatizado para controlar cortin
 ## Palabras clave
 Inmersion, experiencia, automatizacion, PCB.
 
-## Poster del proyecto
+## Poster o brochure
 ![Poster del proyecto](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Poster%20del%20proyecto/Poster%20espacio%20inmersivo.png)
 
 
@@ -264,5 +264,5 @@ Para las personas que quieran replicar el presente proyecto se tienen las siguie
 3. **Mejora en la eficiencia energética**:
    - Implementar un modo de bajo consumo cuando el sistema no esté en uso activo, lo que prolongaría la vida útil de las baterías y haría el proyecto más sostenible.
 
-## Referentes 
-Los referentes consultados para el presente proyecto se pueden revisar en la carpeta de nombrada "Referencias - Datasheet".
+## Referentes
+Para consultar los referentes utilizados en el presente proyecto se debe dirigir a la carpeta llamada "Referencias - Datasheet".
