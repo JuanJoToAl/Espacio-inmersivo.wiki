@@ -1,9 +1,7 @@
 ## Título del proyecto
-
 Espacio Inmersivo
 
 ## Integrantes
-
 Juan Jose Tobar Alvarez
 Karina Guitierrez Cerquera
 Cristian Eduardo Robayo Martinez
@@ -16,11 +14,6 @@ Inmersion, experiencia, automatizacion, PCB.
 
 ## Poster o brochure
 ![Poster del proyecto](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Poster%20del%20proyecto/Poster%20espacio%20inmersivo.png)
-
-
-## Imagen tipo banner de la implementación del proyecto (resultado final)
-
-
 
 ## Vídeo del proyecto: Deberá crear un vídeo y subirlo a una plataforma como puede ser Youtube, explicando del proyecto lo siguiente:
 
@@ -52,16 +45,16 @@ El proyecto puede influir en pequeña escala a la gente que sea testigo o partic
 
 
 
-# Diseño de la solución 
+# Diseño de la solución (Página 3)
 ## Diagramas de caja negra (abstractos)
 La siguiente imagen muestra un diagrama de caja negra sobre el proyecto. 
-![Diagrama de caja negra](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Diagrama%20de%20caja%20negra.png)
+![Diagrama de caja negra](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Archivos%20dise%C3%B1o%20de%20la%20soluci%C3%B3n/Diagrama%20de%20caja%20negra.png)
 
 ## Diagramas tecnológicos
 
 ## Diagrama de flujo general del proyecto (cómo interactúa con el usuario final)
 El sieguiente diagrama de flujo expone el proceso de interación del usuario final con el proyecto.
-![Diagrama de flujo general del proyecto](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Diagrama%20de%20flujo%20c%C3%B3digo.png)
+![Diagrama de flujo general del proyecto](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Archivos%20dise%C3%B1o%20de%20la%20soluci%C3%B3n/Diagrama%20flujo%20general%20del%20proyecto.png)
 
 ## Impacto ambiental y acciones propuestas de mitigación
 ---
@@ -96,10 +89,10 @@ El sieguiente diagrama de flujo expone el proceso de interación del usuario fin
 
 ## Diseño corte 3D o corte láser
 Para la fabricación de la estructura de madera MDF se utilizó el diseño expuesto a continuación
-![Diseño para corte láser](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Dise%C3%B1o%20para%20corte%20l%C3%A1ser.jpg)
+![Diseño para corte láser](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Archivos%20dise%C3%B1o%20e%20implemensaci%C3%B3n%20del%20case/Dise%C3%B1o%20para%20corte%20l%C3%A1ser.jpg)
 
 En la siguiente imagen se muestra una versión a escala reducira de la estructura en madera realizada. Esta se usó para ajustar medidas y pruebas de funcionamiento.
-![Diseño para corte láser](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Modelo%20reducido%20de%20estructura%20MDF.jpeg)
+![Diseño para corte láser](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Archivos%20dise%C3%B1o%20e%20implemensaci%C3%B3n%20del%20case/Modelo%20reducido%20de%20estructura%20MDF.jpeg)
 
 ## Evidencias de implementación (imágenes, vídeos)
 
@@ -120,10 +113,10 @@ https://github.com/user-attachments/assets/f787885c-6999-43d3-8214-14c2c1815ee7
 
 ### Diseño de PCB layout (imagen del ruteo)
 
-![Diseño de PCB layout](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Dise%C3%B1o%20de%20PCB%20layout.jpg)
+![Diseño de PCB layout](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Archivos%20dise%C3%B1o%20e%20implementaci%C3%B3n%20electr%C3%B3nica/Dise%C3%B1o%20de%20PCB%20layout.jpg)
 
 ### Imagen PNG en 3D del diseño final de la PCB
-![image](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Dise%C3%B1o%203D%20PCB.jpg)
+![image](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Archivos%20dise%C3%B1o%20e%20implementaci%C3%B3n%20electr%C3%B3nica/Dise%C3%B1o%203D%20PCB.jpg)
 ![image](https://github.com/user-attachments/assets/1f7ba6ad-88ac-49fa-b2e7-b8a6796c3d92)
 ![image](https://github.com/user-attachments/assets/1476a735-9a4c-43d8-b249-0c2c699c8937)
 
@@ -152,11 +145,6 @@ stateDiagram-v2
     ExtenderCortinas --> [*]: Volver al inicio del bucle
     ManoNoDetectada --> [*]: Volver al inicio del bucle
 ```
-
-
-## Código sobre las diferentes pruebas unitarias de sensores y actuadores
-
-
 
 ## Diagramas o código explicado sobre el cómo interactúa con otras interfaces
 ```python
@@ -233,9 +221,6 @@ while True:
     sleep(5)  # Esperar 5 segundos antes de repetir el bucle
 ```
 
-## Otros códigos y plataformas usadas (NodeJS, Appinventor, etc).
-
-
 
 # Evidencias 
 
@@ -246,7 +231,6 @@ descubrimientos, aciertos o desaciertos.
 
 
 # Conclusiones y recomendaciones futuras
-
 ## Conclusiones
 El presente proyecto de control de cortinas con sensor ultrasónico y ESP32 demostró ser una solución innovadora y funcional para automatizar espacios inmersivos. Aunque logramos integrar correctamente los componentes (sensor, motor, luz y ESP32) y el código funcionó como esperábamos, enfrentamos desafíos significativos. Por un lado, el tiempo fue un factor limitante, lo que nos obligó a optimizar el desarrollo y las pruebas. Por otro, el costo del hardware, especialmente el puente H L293D y el ESP32, resultó más elevado de lo previsto. A pesar de estos obstáculos, el proyecto cumplió su objetivo y nos dejó valiosas lecciones sobre integración de hardware y software, así como sobre la importancia de una planificación eficiente.
 
