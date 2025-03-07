@@ -121,8 +121,8 @@ https://github.com/user-attachments/assets/682b550b-408c-4849-80cc-71aa6deda6bd
 
 ![PCB con componentes soldados 2](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Archivos%20dise%C3%B1o%20e%20implementaci%C3%B3n%20electr%C3%B3nica/PCB%20con%20componentes%20soldados.jpeg)
 
-### Imagen de la PCB con los sensores, actuadores y demás componentes interconectados
-
+### Imagen de la PCB con los componentes interconectados
+![PCB con componentes integrados](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/15949a781f6c4ebe69a36ea97e1631856e2b06a2/Archivos%20dise%C3%B1o%20e%20implementaci%C3%B3n%20electr%C3%B3nica/PCB%20con%20componentes%20integrados.jpg)
 
 # Diseño e implementación de software 
 
