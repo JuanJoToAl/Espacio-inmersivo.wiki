@@ -104,7 +104,7 @@ https://github.com/user-attachments/assets/21c3cb41-46c6-40b8-a2a7-acc35d63dcb3
 ![Diseño esquemático del circuito](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Archivos%20dise%C3%B1o%20e%20implementaci%C3%B3n%20electr%C3%B3nica/Dise%C3%B1o%20esquem%C3%A1tico%20del%20circuito.png)
 
 
-### Diseño de PCB layout (imagen del ruteo)
+### Diseño de PCB layout (ruteo)
 ![Diseño de PCB layout](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Archivos%20dise%C3%B1o%20e%20implementaci%C3%B3n%20electr%C3%B3nica/Dise%C3%B1o%20de%20PCB%20layout.jpg)
 
 ### Imagen PNG en 3D del diseño final de la PCB
