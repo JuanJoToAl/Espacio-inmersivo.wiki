@@ -40,7 +40,7 @@ La problemática o dilema central de un espacio inmersivo basado en experiencias
 El proyecto puede influir en pequeña escala a la gente que sea testigo o participante de la experiencia que dandole reflexion y regocijo dentro del hecho de su inclusion dentro de lo que representa y es la obra. Y en una escala mas global puede darle una vision fresca al mundo sobre la participacion del espectador dentro de una obra, dandole un papel mas influyente y necesario dentro de la obra, pues la ejecucion y muestra completa del objeto/obra se da a partir precisamente del usuario, 
 
 ## Ruta o roadmap o cronograma
-
+![Cronograma](https://github.com/user-attachments/assets/b2107148-81b5-4c06-a070-c5b979767170)
 
 
 # Diseño de la solución (Página 3)
@@ -97,10 +97,8 @@ En la siguiente imagen se muestra una versión a escala reducira de la estructur
 
 # Diseño e implementación electrónica 
 
-## Simulaciones según haya sido necesario (opcional)
 ## Imágenes sobre los diseños creados (papel/tablero) sobre las tecnologías a usar
 El siguiente video muestra una versión en miniatura del espacio inmersivo. Este utiliza las tecnologías más básicas que hacen parte del funcionamiento del proyecto.
-
 https://github.com/user-attachments/assets/f787885c-6999-43d3-8214-14c2c1815ee7
 
 ## Diseño de PCB en KiCad:
