@@ -122,6 +122,7 @@ https://github.com/user-attachments/assets/682b550b-408c-4849-80cc-71aa6deda6bd
 
 
 ### Imagen de la PCB con componentes soldados
+![PCB con componentes soldados 1](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Archivos%20dise%C3%B1o%20e%20implementaci%C3%B3n%20electr%C3%B3nica/Imagen%20componentes%20soldados%202.jpeg)
 
 ### Imagen de la PCB con los sensores, actuadores y demás componentes interconectados
 
