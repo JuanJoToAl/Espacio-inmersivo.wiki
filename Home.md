@@ -126,7 +126,7 @@ https://github.com/user-attachments/assets/682b550b-408c-4849-80cc-71aa6deda6bd
 
 # Diseño e implementación de software 
 
-## Diagrama(s) de flujo sobre las diferentes tareas que realiza el proyecto (A nivel de la solución)
+## Diagrama de flujo sobre las tareas que realiza el proyecto a nivel de solución
 ```mermaid
 stateDiagram-v2
     [*] --> Inicio
