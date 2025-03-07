@@ -116,8 +116,8 @@ https://github.com/user-attachments/assets/76282ff6-6276-4267-b23e-1925269a1165
 ![image](https://github.com/user-attachments/assets/1f7ba6ad-88ac-49fa-b2e7-b8a6796c3d92)
 ![image](https://github.com/user-attachments/assets/1476a735-9a4c-43d8-b249-0c2c699c8937)
 
-### Fotografías de la PCB fabricada
-https://github.com/user-attachments/assets/73bcb2f3-013d-4cea-b828-6a951bb66e76
+### Video de la PCB fabricada
+
 
 ### Imagen de la PCB con componentes soldados
 
