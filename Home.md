@@ -17,8 +17,6 @@ Inmersion, experiencia, automatizacion, PCB.
 
 ## Vídeo del proyecto: Deberá crear un vídeo y subirlo a una plataforma como puede ser Youtube, explicando del proyecto lo siguiente:
 
-
-
 ### La problemática
 ### La solución planteada (los módulos usados)
 ### El criterio que tuvo para las decisiones tomadas
