@@ -11,7 +11,7 @@ El presente proyecto consiste en un **sistema automatizado para controlar cortin
 ## Palabras clave
 Inmersion, experiencia, automatizacion, PCB.
 
-## Poster o brochure
+## Poster
 ![Poster del proyecto](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Poster%20del%20proyecto/Poster%20espacio%20inmersivo.png)
 
 ## Vídeo del proyecto: Deberá crear un vídeo y subirlo a una plataforma como puede ser Youtube, explicando del proyecto lo siguiente:
