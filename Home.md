@@ -99,8 +99,9 @@ En la siguiente imagen se muestra una versión a escala reducira de la estructur
 
 ## Imágenes sobre los diseños creados (papel/tablero) sobre las tecnologías a usar
 El siguiente video muestra una versión en miniatura del espacio inmersivo. Este utiliza las tecnologías más básicas que hacen parte del funcionamiento del proyecto.
-https://github.com/user-attachments/assets/76282ff6-6276-4267-b23e-1925269a1165
 
+
+https://github.com/user-attachments/assets/21c3cb41-46c6-40b8-a2a7-acc35d63dcb3
 
 ## Diseño de PCB en KiCad:
 
