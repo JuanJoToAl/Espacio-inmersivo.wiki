@@ -2,9 +2,8 @@
 Espacio Inmersivo
 
 ## Integrantes
-Juan Jose Tobar Alvarez
-Karina Guitierrez Cerquera
-Cristian Eduardo Robayo Martinez
+Juan Jose Tobar Alvarez,
+Karina Guitierrez Cerquera y Cristian Eduardo Robayo Martinez
 
 ## Introducción
 El presente proyecto consiste en un **sistema automatizado para controlar cortinas** en un espacio inmersivo, utilizando un **ESP32** como núcleo de control, un **sensor ultrasónico** para detectar la proximidad de una persona y un **motor controlado por un puente H L293D** para mover las cortinas. Al acercarse la mano a menos de 10 cm del sensor, el sistema activa el motor para abrir o cerrar las cortinas, mientras una luz indicadora proporciona retroalimentación visual. Aunque enfrentamos desafíos como la gestión del tiempo y los costos de los componentes, el prototipo resultante demuestra cómo la tecnología puede crear interacciones intuitivas y funcionales en entornos inmersivos.
@@ -37,20 +36,18 @@ La problemática o dilema central de un espacio inmersivo basado en experiencias
 5.	Fusionar arte y funcionalidad, generando productos que puedan adaptarse a diferentes ámbitos como la producción audiovisual, el marketing y el entretenimiento.
 
 ## Alcance
-El proyecto puede influir en pequeña escala a la gente que sea testigo o participante de la experiencia que dandole reflexion y regocijo dentro del hecho de su inclusion dentro de lo que representa y es la obra. Y en una escala mas global puede darle una vision fresca al mundo sobre la participacion del espectador dentro de una obra, dandole un papel mas influyente y necesario dentro de la obra, pues la ejecucion y muestra completa del objeto/obra se da a partir precisamente del usuario, 
+El proyecto puede influir en pequeña escala a la gente que sea testigo o participante de la experiencia que dandole reflexion y regocijo dentro del hecho de su inclusion dentro de lo que representa y es la obra. Y en una escala mas global puede darle una vision fresca al mundo sobre la participacion del espectador dentro de una obra, dandole un papel mas influyente y necesario dentro de la obra, pues la ejecucion y muestra completa del objeto/obra se da a partir precisamente del usuario.
 
 ## Cronograma
 ![Cronograma](https://github.com/user-attachments/assets/b2107148-81b5-4c06-a070-c5b979767170)
 
 
-# Diseño de la solución (Página 3)
-## Diagramas de caja negra (abstractos)
+# Diseño de la solución 
+## Diagramas de caja negra 
 La siguiente imagen muestra un diagrama de caja negra sobre el proyecto. 
 ![Diagrama de caja negra](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Archivos%20dise%C3%B1o%20de%20la%20soluci%C3%B3n/Diagrama%20de%20caja%20negra.png)
 
-## Diagramas tecnológicos
-
-## Diagrama de flujo general del proyecto (cómo interactúa con el usuario final)
+## Diagrama de flujo general del proyecto
 El sieguiente diagrama de flujo expone el proceso de interación del usuario final con el proyecto.
 ![Diagrama de flujo general del proyecto](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Archivos%20dise%C3%B1o%20de%20la%20soluci%C3%B3n/Diagrama%20flujo%20general%20del%20proyecto.png)
 
@@ -92,12 +89,10 @@ Para la fabricación de la estructura de madera MDF se utilizó el diseño expue
 En la siguiente imagen se muestra una versión a escala reducira de la estructura en madera realizada. Esta se usó para ajustar medidas y pruebas de funcionamiento.
 ![Diseño para corte láser](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Archivos%20dise%C3%B1o%20e%20implemensaci%C3%B3n%20del%20case/Modelo%20reducido%20de%20estructura%20MDF.jpeg)
 
-## Evidencias de implementación (imágenes, vídeos)
-
 
 # Diseño e implementación electrónica 
 
-## Imágenes sobre los diseños creados (papel/tablero) sobre las tecnologías a usar
+## Video de diseño en versión miniatura del proyecto
 El siguiente video muestra una versión en miniatura del espacio inmersivo. Este utiliza las tecnologías más básicas que hacen parte del funcionamiento del proyecto.
 
 
