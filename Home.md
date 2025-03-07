@@ -221,12 +221,13 @@ while True:
 
 
 # Evidencias 
+El siguiente contenido son las imágenes y videos que muestran evidencia de la implementación del proyecto.
+![Imagen implementación 1](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Evidencias/Imagen%20implementaci%C3%B3n%201.jpeg)
+![Imagen implementación 2](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Evidencias/Imagen%20implementaci%C3%B3n%202.jpeg)
 
+https://github.com/user-attachments/assets/3df05fb1-d1a2-4be8-9971-dcb824b2f734
 
-## Puede subir información sobre el proceso de integración y de ensamble de cada cosa que sea relevante para el grupo por ejemplo, aquellas cosas que no funcionaron o se dañaron, aquellas cosas que fueron 
-descubrimientos, aciertos o desaciertos.
-
-
+https://github.com/user-attachments/assets/93060b50-9dd4-43b6-805b-64a6ecf9c959
 
 # Conclusiones y recomendaciones futuras
 ## Conclusiones
