@@ -33,6 +33,9 @@ El proyecto puede influir en pequeña escala a la gente que sea testigo o partic
 ## Cronograma
 ![Cronograma](https://github.com/user-attachments/assets/b2107148-81b5-4c06-a070-c5b979767170)
 
+# Video del proyecto
+
+https://youtu.be/MaQDTJsSpZ4
 
 # Diseño de la solución 
 ## Diagramas de caja negra 
