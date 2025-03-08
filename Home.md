@@ -35,7 +35,7 @@ El proyecto puede influir en pequeña escala a la gente que sea testigo o partic
 
 # Video del proyecto
 
-https://youtu.be/MaQDTJsSpZ4
+https://youtube.com/shorts/1XrvfwWaopM?feature=share
 
 # Diseño de la solución 
 ## Diagramas de caja negra 
