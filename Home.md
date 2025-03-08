@@ -14,14 +14,6 @@ Inmersion, experiencia, automatizacion, PCB.
 ## Poster
 ![Poster del proyecto](https://github.com/JuanJoToAl/Espacio-inmersivo/blob/main/Poster%20del%20proyecto/Poster%20espacio%20inmersivo.png)
 
-## Vídeo del proyecto: Deberá crear un vídeo y subirlo a una plataforma como puede ser Youtube, explicando del proyecto lo siguiente:
-
-### La problemática
-### La solución planteada (los módulos usados)
-### El criterio que tuvo para las decisiones tomadas
-### El funcionamiento del proyecto desde el punto de vista del usuario
-## Recomendaciones y conclusiones
-
 # Contexto 
 
 ## Problemática
